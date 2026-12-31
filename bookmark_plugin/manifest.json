@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "书签卡片",
-  "version": "1.0.0",
+  "version": "1.5.8",
   "description": "把 Edge 收藏夹渲染成卡片网格",
   "permissions": ["bookmarks", "favicon", "clipboardWrite"],
   "action": { "default_title": "打开书签卡片" },
