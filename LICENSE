@@ -8,7 +8,9 @@ tangpopo2828 所有，保留所有权利。
 一、允许的使用方式
 
 1. 出于个人学习、查看、备份目的，可以克隆或下载本仓库，并在本地运行。
-2. 出于个人使用目的，可以在本地修改代码自用，无需另行授权。
+2. 允许将本扩展安装到自己使用的浏览器中（例如通过"加载解压缩的扩展"方式），
+   用于个人日常使用，无需另行授权。
+3. 出于个人使用目的，可以在本地修改代码自用，无需另行授权。
 
 二、禁止的使用方式
 
@@ -40,8 +42,9 @@ tangpopo2828 所有，保留所有权利。
 
 Copyright (c) 2027 tangpopo2828. All rights reserved.
 
-All content in this repository is the property of the author. You may clone and
-run it for personal, non-commercial use. Redistribution, republication, or
-commercial use without prior written permission is prohibited. The software is
-provided "AS IS", without warranty of any kind, and the author shall not be
-liable for any damages arising from its use.
+All content in this repository is the property of the author. You may clone,
+run, install and use it in your own browser for personal, non-commercial
+purposes. Redistribution, republication, or commercial use without prior
+written permission is prohibited. The software is provided "AS IS", without
+warranty of any kind, and the author shall not be liable for any damages
+arising from its use.
